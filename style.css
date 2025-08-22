@@ -1,0 +1,26 @@
+* { 
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, Arial, sans-serif;
+}
+
+#container {
+    width: 960px;
+    height: 960px;
+    margin: 20px auto; /* center horizontally */
+    display: flex;
+    flex-wrap: wrap; /* very important so they fit in rows */
+    box-sizing: content-box;
+    border: 1px solid #ccc; /* optional, to see it on screen */
+}
+
+.square {
+    width: calc(960px / 16);
+    height: calc(960px / 16);
+    background-color: lightblue;
+    border: 1px solid #ddd;
+    flex: 1 0 auto; /* let flexbox handle placement */
+}
